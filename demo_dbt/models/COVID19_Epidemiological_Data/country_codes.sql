@@ -1,5 +1,5 @@
 with demographics as (
-    select * from {{ source('COVID19_Epidemiological_Data', 'DEMOGRAPHICS') }}
+    select * from {{ source('COVID19_EPIDEMIOLOGICAL_DATA', 'DEMOGRAPHICS') }}
 ),
 country_codes as (
     select * from {{ ref('country_code') }}
